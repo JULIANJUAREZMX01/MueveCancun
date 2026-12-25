@@ -8,9 +8,16 @@ updates:
     open-pull-requests-limit: 5
     groups:
       dev-tooling:
-        patterns: ["eslint*", "typescript*", "vitest*", "playwright*"]
-      astro:
-        patterns: ["astro*", "@astrojs/*"]
+        patterns: ["eslint*", "typescript*", "playwright*"]
+      astro-vite-toolchain:
+        patterns: ["astro", "@astrojs/*", "vite", "vitest", "esbuild"]
+        update-types: ["minor", "patch"]
+      frontend-minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    ignore:
+      - dependency-name: "astro"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "cargo"
     directory: "/rust-wasm"
@@ -18,3 +25,16 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 3
+    groups:
+      rust-crates:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    groups:
+      actions-all:
+        patterns: ["*"]
