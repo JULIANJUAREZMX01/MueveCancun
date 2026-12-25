@@ -1,0 +1,9 @@
+name: "MueveCancun source analysis"
+# Omit generated artifacts, not handwritten source or workflow files.
+paths-ignore:
+  - "dist/**"
+  - "**/node_modules/**"
+  - "**/target/**"
+  - "**/pkg/**"
+  - "coverage/**"
+  - "**/*.wasm"
