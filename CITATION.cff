@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: 'MueveCancún: Offline-First Urban Transit Routing PWA Powered by Astro, IndexedDB and
+  Multi-Crate Rust/WASM'
+message: Si utilizas MueveCancún o su arquitectura, cita el software con estos metadatos.
+type: software
+authors:
+- family-names: Juárez Alvarado
+  given-names: Julián Alexander
+  alias: JAJA.DEV
+  city: Cancún
+  country: MX
+  website: https://julianjuarezmx01.github.io/
+repository-code: https://github.com/JULIANJUAREZMX01/MueveCancun
+url: https://julianjuarezmx01.github.io/proyectos/mueve/
+abstract: Aplicación de transporte público en Cancún. El navegador calcula rutas sobre un catálogo
+  almacenado localmente con IndexedDB y módulos Rust/WebAssembly. La consulta sin red requiere
+  una carga previa.
+keywords:
+- rust
+- webassembly
+- wasm
+- astro
+- pwa
+- offline-first
+- indexeddb
+- cancun
+- transit
+- jaja-dev
